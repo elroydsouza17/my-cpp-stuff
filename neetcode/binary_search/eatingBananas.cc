@@ -22,10 +22,10 @@ public:
 
       for (int i = 0; i < piles.size(); i++) {
         int banana_in_pile = piles[i];
-        hours_taken += banana_in_pile / mid;
-        if (banana_in_pile % mid > 0) {
-          hours_taken++;
-        }
+        hours_taken += (banana_in_pile / mid) + ((banana_in_pile % mid) || 0) ;
+        // if (banana_in_pile % mid > 0) {
+        //   hours_taken++;
+        // }
 
         std::cout << "Num of bananas: " << banana_in_pile << "\n";
         std::cout << "speed per hour: " << mid << "\n";
